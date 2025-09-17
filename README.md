@@ -46,3 +46,8 @@ This isn’t your boring Tic Tac Toe. John Wick and Spider-Man face off in a cha
     Outsmart your opponent, dodge the bombs, and treasure your way to victory.
 
 Then brag about it in the Reddit thread 😎.
+
+# Samples::
+![sample 1](./assets/Recording%202025-09-17%20233205.gif)
+
+![sample 2](./assets/Recording%202025-09-17%20233318.gif)
